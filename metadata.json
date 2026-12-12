@@ -1,0 +1,6 @@
+{
+  "name": "HOMESTYLE",
+  "description": "Hashamatli mebel va zamonaviy interyer dizayn onlayn do'koni.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
